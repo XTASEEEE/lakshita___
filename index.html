@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Lakshita</title>
+<meta name="claude:search" content="A short, private love letter web page addressed to one person. It shows a handwritten-style heading, a heartfelt letter, and a final gentle question with two answers. Soft blush and wine colours with slowly falling petals. Similar to a digital love letter or apology card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one narrow letter column on blush paper, petals drifting behind it. */
+:root{
+  --paper:#fbeee9; --ink:#3b1220; --muted:#7a4a58; --rose:#c2456b; --rose-deep:#9c2f52; --gold:#d9a441;
+  --display:"Cormorant Garamond",Georgia,serif; --body:"Nunito Sans",system-ui,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.75;-webkit-font-smoothing:antialiased}
+canvas#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+main{position:relative;z-index:1;max-width:620px;margin:0 auto;padding:0 20px 72px}
+h1,h2{font-family:var(--display);font-weight:600;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="petals" aria-hidden="true"></canvas>
+<main>
+
+<style>
+header{padding:64px 0 28px;text-align:left}
+.kicker{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose-deep);margin:0 0 10px}
+h1{font-size:clamp(56px,16vw,96px);line-height:1;margin:0 0 14px;font-style:italic;color:var(--rose-deep)}
+.sub{font-size:20px;color:var(--muted);max-width:30ch;margin:0}
+.rule{height:2px;width:72px;background:var(--gold);border:0;margin:34px 0 0}
+</style>
+<header>
+  <p class="kicker">A page made only for you</p>
+  <h1>Dear Lakshita,</h1>
+  <p class="sub">I built this so I could say a few things properly.</p>
+  <hr class="rule">
+</header>
+
+<style>
+.letter p{margin:0 0 1.15em}
+.letter h2{font-size:30px;font-style:italic;color:var(--rose-deep);margin:1.6em 0 .35em}
+.pull{font-family:var(--display);font-style:italic;font-size:clamp(24px,6vw,30px);line-height:1.35;color:var(--ink);border-left:3px solid var(--rose);padding:2px 0 2px 18px;margin:1.6em 0}
+</style>
+<section class="letter">
+  <p>I don’t know if this is the right time to write this, but I know there are things I’ve been carrying in my heart that I’d like you to know. I’m not writing to change your mind or put any expectations on you. I just hope you read this with a peaceful heart and understand where I’m coming from.</p>
+
+  <p>I miss the little things about you. The way you’d get annoyed like a little baby girl whenever you didn’t have new clothes to wear for an outing. The way your soft hand would gently brush against my head whenever I hugged you. And I’ll never forget 31st October 2026. That’s the day I realised I’d genuinely fallen in love with you, even though it was also around the time I started feeling you drift away from me. It’s strange how one date can hold both such beautiful and painful memories.</p>
+
+  <p class="pull">I don’t think I’ve ever been able to look at you and see anything less than someone special.</p>
+
+  <p>Your little imperfections, your habits, your personality, everything that makes you who you are. I wouldn’t want to change those things.</p>
+
+  <p>To this day, I’m not entirely sure where things started changing between us. I’ve often wondered if I missed something or if there was something I could have handled differently. I know I wasn’t perfect, but I never wanted my feelings to become a reason for you to feel uncomfortable.</p>
+
+  <p>If there were ever a chance for us to start again, I’d genuinely want to take it. Not because I expect everything to magically become perfect, but because I still believe there’s something worth trying for. I’d like us to take things slowly, understand each other better, and perhaps create something healthier than what we had before.</p>
+
+  <p>And if your answer is no, I’ll respect it. I won’t question your feelings or try to convince you otherwise. A part of me will probably always wish things had turned out differently, but I’d never want you to feel uncomfortable because of what I feel. You’ll always be someone I’ll be glad I met, regardless of where life takes us.</p>
+</section>
+
+<style>
+.ask{margin-top:44px;background:#fff7f4;border:1px solid #efcfd0;border-radius:18px;padding:30px 24px;text-align:center;box-shadow:0 10px 30px -18px rgba(156,47,82,.45)}
+.ask h2{font-size:clamp(30px,8vw,40px);margin:0 0 6px;line-height:1.15}
+.ask p{margin:0 0 22px;color:var(--muted)}
+.choices{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+button{font:600 17px var(--body);border-radius:999px;padding:13px 24px;cursor:pointer;min-height:48px;border:2px solid var(--rose);transition:transform .15s,background .15s}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+button:hover{transform:translateY(-2px)}
+.yes{background:var(--rose);color:#fff}
+.yes:hover{background:var(--rose-deep)}
+.later{background:transparent;color:var(--rose-deep)}
+.later:hover{background:#f7dfe0}
+#reply{margin:24px 0 0;font-family:var(--display);font-style:italic;font-size:24px;line-height:1.4;color:var(--ink);min-height:1px}
+#reply small{display:block;font:400 15px var(--body);font-style:normal;color:var(--muted);margin-top:8px}
+</style>
+<section class="ask" aria-labelledby="q">
+  <h2 id="q">Would you be open to talking?</h2>
+  <p>Either answer is a good one. Tap whichever is true for you.</p>
+  <div class="choices">
+    <button type="button" class="yes" id="btn-yes">Yes, I'd like that</button>
+    <button type="button" class="later" id="btn-later">I need more time</button>
+  </div>
+  <div id="reply" role="status" aria-live="polite"></div>
+</section>
+
+<style>
+footer{margin-top:40px;text-align:center;color:var(--muted);font-size:15px}
+footer .sig{font-family:var(--display);font-style:italic;font-size:26px;color:var(--rose-deep);margin:0 0 4px}
+</style>
+<footer>
+  <p class="sig">Yours, Soham</p>
+  <p>Thank you for reading this far.</p>
+</footer>
+
+</main>
+
+<script>
+(function(){
+  var reply=document.getElementById('reply');
+  document.getElementById('btn-yes').addEventListener('click',function(){
+    reply.innerHTML='Thank you. That means more than I can say.<small>I put together a small idea for an evening, only if you feel like it. <a href="evening.html" style="color:var(--rose-deep)">Take a look</a>. Taking you there in a moment.</small>';
+    setTimeout(function(){try{location.href='evening.html';}catch(e){}},3500);
+  });
+  document.getElementById('btn-later').addEventListener('click',function(){
+    reply.innerHTML='Of course. Take all the time you need.<small>There’s no clock on this, and no hard feelings either way.</small>';
+  });
+
+  /* Slow drifting petals */
+  var c=document.getElementById('petals'),x=c.getContext('2d'),W,H,P=[],reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function size(){var d=window.devicePixelRatio||1;W=c.width=innerWidth*d;H=c.height=innerHeight*d;}
+  size();addEventListener('resize',size);
+  var cols=['#e9a5b7','#f2c3cd','#d9708f','#f6d8b0'];
+  for(var i=0;i<28;i++)P.push({x:Math.random(),y:Math.random(),r:6+Math.random()*9,s:.0002+Math.random()*.0003,w:Math.random()*6,a:Math.random()*6,c:cols[i%cols.length]});
+  function draw(){
+    x.clearRect(0,0,W,H);
+    var d=window.devicePixelRatio||1;
+    P.forEach(function(p){
+      if(!reduce){p.y+=p.s;p.w+=.01;p.a+=.012;if(p.y>1.05){p.y=-.05;p.x=Math.random();}}
+      var px=(p.x+Math.sin(p.w)*.03)*W,py=p.y*H;
+      x.save();x.translate(px,py);x.rotate(p.a);x.globalAlpha=.5;x.fillStyle=p.c;
+      x.beginPath();x.ellipse(0,0,p.r*d,p.r*.55*d,0,0,Math.PI*2);x.fill();x.restore();
+    });
+    if(!reduce)requestAnimationFrame(draw);
+  }
+  draw();
+})();
+</script>
+</body>
+</html>
